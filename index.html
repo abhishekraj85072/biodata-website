@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Marriage Biodata Generator</title>
+
+<link rel="stylesheet" href="style.css">
+
+<!-- Cropper.js -->
+<link href="https://unpkg.com/cropperjs@1.6.2/dist/cropper.min.css" rel="stylesheet">
+<script src="https://unpkg.com/cropperjs@1.6.2/dist/cropper.min.js"></script>
+
+</head>
+<body>
+
+<h1>Marriage Biodata Generator</h1>
+
+<div class="app">
+
+<!-- ================= FORM ================= -->
+<div class="form">
+
+<h2>Fill Biodata</h2>
+
+<h3>Personal Details</h3>
+<input id="name" placeholder="Name">
+<input id="gender" placeholder="Gender">
+<input id="dob" placeholder="Date of Birth">
+<input id="pob" placeholder="Place of Birth">
+<input id="height" placeholder="Height">
+<input id="blood" placeholder="Blood Group">
+<input id="religion" placeholder="Religion">
+<input id="motherTongue" placeholder="Mother Tongue">
+<input id="complexion" placeholder="Complexion">
+<input id="caste" placeholder="Caste">
+
+<h3>Education & Profession</h3>
+<input id="matric" placeholder="Matric">
+<input id="inter" placeholder="Intermediate">
+<input id="education" placeholder="Highest Education">
+<input id="college" placeholder="College Name">
+<input id="profession" placeholder="Profession">
+<input id="organization" placeholder="Organization">
+
+<h3>Family Details</h3>
+<input id="father" placeholder="Father's Name">
+<input id="fatherOcc" placeholder="Father's Occupation">
+<input id="mother" placeholder="Mother's Name">
+<input id="motherOcc" placeholder="Mother's Occupation">
+<input id="brothers" placeholder="Brothers">
+<input id="sisters" placeholder="Sisters">
+
+<h3>Contact</h3>
+<textarea id="address" placeholder="Address"></textarea>
+<input id="email" placeholder="Email">
+
+<h3>Photo Upload & Crop</h3>
+<input type="file" accept="image/*" onchange="loadPhoto(event)">
+
+<div class="crop-area">
+  <img id="cropImage">
+</div>
+
+<button onclick="cropPhoto()">Crop Photo</button>
+
+<hr>
+
+<button onclick="updatePreview()">Preview</button>
+<button onclick="downloadPDF()">Download A4 PDF</button>
+
+</div>
+
+<!-- ================= PREVIEW ================= -->
+<div class="preview" id="biodata">
+
+<div class="header">
+<div class="om">🕉️ श्री गणेशाय नमः</div>
+<h2>MARRIAGE BIODATA</h2>
+</div>
+
+<div class="content">
+
+<div class="details">
+
+<h3>Personal Details</h3>
+<table>
+<tr><td>Name</td><td id="p-name"></td></tr>
+<tr><td>Gender</td><td id="p-gender"></td></tr>
+<tr><td>DOB</td><td id="p-dob"></td></tr>
+<tr><td>Place of Birth</td><td id="p-pob"></td></tr>
+<tr><td>Height</td><td id="p-height"></td></tr>
+<tr><td>Blood Group</td><td id="p-blood"></td></tr>
+<tr><td>Religion</td><td id="p-religion"></td></tr>
+<tr><td>Mother Tongue</td><td id="p-motherTongue"></td></tr>
+<tr><td>Complexion</td><td id="p-complexion"></td></tr>
+<tr><td>Caste</td><td id="p-caste"></td></tr>
+</table>
+
+<h3>Education & Profession</h3>
+<table>
+<tr><td>Matric</td><td id="p-matric"></td></tr>
+<tr><td>Intermediate</td><td id="p-inter"></td></tr>
+<tr><td>Education</td><td id="p-education"></td></tr>
+<tr><td>College</td><td id="p-college"></td></tr>
+<tr><td>Profession</td><td id="p-profession"></td></tr>
+<tr><td>Organization</td><td id="p-organization"></td></tr>
+</table>
+
+<h3>Family Details</h3>
+<table>
+<tr><td>Father</td><td id="p-father"></td></tr>
+<tr><td>Father Occupation</td><td id="p-fatherOcc"></td></tr>
+<tr><td>Mother</td><td id="p-mother"></td></tr>
+<tr><td>Mother Occupation</td><td id="p-motherOcc"></td></tr>
+<tr><td>Brothers</td><td id="p-brothers"></td></tr>
+<tr><td>Sisters</td><td id="p-sisters"></td></tr>
+</table>
+
+<h3>Contact</h3>
+<table>
+<tr><td>Address</td><td id="p-address"></td></tr>
+<tr><td>Email</td><td id="p-email"></td></tr>
+</table>
+
+</div>
+
+<div class="photo">
+<img id="photoPreview">
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+<script src="script.js"></script>
+
+</body>
+</html>
